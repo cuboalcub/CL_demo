@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", "Helvetica Neue", system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", "SF Mono", monospace;
+
+  --color-soft-bg: #F7F6F3;
+  --color-soft-surface: #FFFFFF;
+  --color-soft-border: #EAEAEA;
+  --color-soft-text: #111111;
+  --color-soft-muted: #787774;
+
+  --color-pale-red: #FDEBEC;
+  --color-pale-red-text: #9F2F2D;
+  --color-pale-blue: #E1F3FE;
+  --color-pale-blue-text: #1F6C9F;
+  --color-pale-green: #EDF3EC;
+  --color-pale-green-text: #346538;
+  --color-pale-yellow: #FBF3DB;
+  --color-pale-yellow-text: #956400;
+
+  --animate-ambient-drift: ambient-drift 25s ease-in-out infinite;
+  --animate-ambient-drift-reverse: ambient-drift-reverse 30s ease-in-out infinite;
+}
+
+@keyframes ambient-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(40px, -30px) scale(1.05); }
+  50% { transform: translate(-20px, 20px) scale(0.95); }
+  75% { transform: translate(30px, 40px) scale(1.02); }
+}
+
+@keyframes ambient-drift-reverse {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(-30px, 40px) scale(0.95); }
+  50% { transform: translate(20px, -20px) scale(1.05); }
+  75% { transform: translate(-40px, -30px) scale(0.98); }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
